@@ -1,0 +1,11 @@
+[package]
+name = "gamedata"
+version = "0.1.0"
+edition = "2024"
+description = "Downloads the current game tables into core/data/game_data.json.gz"
+
+[dependencies]
+anime-game-data = { path = "../vendor/anime-game-data", features = ["network"] }
+anyhow = "1"
+flate2 = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["core", "gamedata"]
+exclude = ["vendor"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 2

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artifact Scanner</string>
+    <string name="optimizer_url" translatable="false">https://frzyc.github.io/genshin-optimizer/#/setting</string>
+
+    <string name="steps">1. Close Genshin Impact completely.\n2. Tap Start and allow the VPN. The game opens by itself.\n3. Enter the world. The inventory is read automatically, you don\'t need to open it.</string>
+    <string name="note">The VPN is local: the game\'s traffic goes straight to its servers and nothing is sent anywhere else. Any other VPN is disconnected meanwhile.</string>
+
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="share">Share the file</string>
+    <string name="open_optimizer">Open Genshin Optimizer</string>
+
+    <string name="status_idle">Ready to scan</string>
+    <string name="status_waiting">Waiting for the game to start</string>
+    <string name="status_game">The game is connecting</string>
+    <string name="status_server">Connected to the game server</string>
+    <string name="status_login">Logging in, waiting for the inventory</string>
+    <string name="status_items">Artifacts: %1$d. Waiting for the characters</string>
+    <string name="status_ready">Done! Artifacts: %1$d, weapons: %2$d, characters: %3$d</string>
+
+    <string name="saved">The file is saved in Downloads.</string>
+    <string name="unknown_items">New items skipped: %1$d. The app needs an update.</string>
+
+    <string name="error_vpn">Android refused to create the VPN. Try again.</string>
+    <string name="error_no_game">Genshin Impact is not installed on this phone</string>
+    <string name="error_save">Could not save the file: %1$s</string>
+    <string name="trouble_key">The game has changed its encryption key. The app needs an update.</string>
+    <string name="trouble_login">Could not read the login (%1$s). Close the game completely and log in again.</string>
+</resources>
