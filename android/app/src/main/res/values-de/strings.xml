@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Artefakt-Scanner</string>
+    <string name="steps">1. Beende Genshin Impact vollständig.\n2. Tippe auf „Starten“ und erlaube das VPN. Das Spiel öffnet sich von selbst.\n3. Betritt die Spielwelt. Das Inventar wird automatisch gelesen, du musst es nicht öffnen.</string>
+    <string name="note">Das VPN ist lokal: Der Datenverkehr des Spiels geht direkt an dessen Server, sonst wird nichts gesendet. Ein anderes VPN wird währenddessen getrennt.</string>
+    <string name="start">Starten</string>
+    <string name="stop">Stoppen</string>
+    <string name="share">Datei teilen</string>
+    <string name="open_optimizer">Genshin Optimizer öffnen</string>
+    <string name="status_idle">Bereit zum Scannen</string>
+    <string name="status_waiting">Warte auf den Start des Spiels</string>
+    <string name="status_game">Das Spiel verbindet sich</string>
+    <string name="status_server">Mit dem Spielserver verbunden</string>
+    <string name="status_login">Anmeldung läuft, warte auf das Inventar</string>
+    <string name="status_items">Artefakte: %1$d. Warte auf die Figuren</string>
+    <string name="status_ready">Fertig! Artefakte: %1$d, Waffen: %2$d, Figuren: %3$d</string>
+    <string name="saved">Die Datei wurde unter „Downloads“ gespeichert.</string>
+    <string name="unknown_items">Übersprungene neue Gegenstände: %1$d. Die App muss aktualisiert werden.</string>
+    <string name="error_vpn">Android konnte das VPN nicht erstellen. Versuche es noch einmal.</string>
+    <string name="error_no_game">Genshin Impact ist auf diesem Handy nicht installiert</string>
+    <string name="error_save">Datei konnte nicht gespeichert werden: %1$s</string>
+    <string name="trouble_key">Das Spiel hat seinen Schlüssel geändert. Die App muss aktualisiert werden.</string>
+    <string name="trouble_login">Die Anmeldung konnte nicht gelesen werden (%1$s). Beende das Spiel vollständig und melde dich erneut an.</string>
+</resources>

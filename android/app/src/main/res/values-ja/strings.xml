@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">聖遺物スキャナー</string>
+    <string name="steps">1. 原神を完全に終了します。\n2. 「開始」をタップして VPN を許可します。ゲームは自動で起動します。\n3. ゲームの世界に入ります。バッグは自動で読み取られるので、開く必要はありません。</string>
+    <string name="note">VPN は端末内だけで動作します。ゲームの通信はゲームサーバーに直接送られ、他の場所には何も送信されません。スキャン中、他の VPN は切断されます。</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="share">ファイルを共有</string>
+    <string name="open_optimizer">Genshin Optimizer を開く</string>
+    <string name="status_idle">スキャンできます</string>
+    <string name="status_waiting">ゲームの起動を待っています</string>
+    <string name="status_game">ゲームが接続中です</string>
+    <string name="status_server">ゲームサーバーに接続しました</string>
+    <string name="status_login">ログイン中です。バッグのデータを待っています</string>
+    <string name="status_items">聖遺物：%1$d。キャラクターを待っています</string>
+    <string name="status_ready">完了！聖遺物：%1$d、武器：%2$d、キャラクター：%3$d</string>
+    <string name="saved">ファイルを「ダウンロード」に保存しました。</string>
+    <string name="unknown_items">スキップした新アイテム：%1$d。アプリの更新が必要です。</string>
+    <string name="error_vpn">VPN を作成できませんでした。もう一度お試しください。</string>
+    <string name="error_no_game">この端末に原神がインストールされていません</string>
+    <string name="error_save">ファイルを保存できませんでした：%1$s</string>
+    <string name="trouble_key">ゲームの暗号鍵が変更されました。アプリの更新が必要です。</string>
+    <string name="trouble_login">ログインを読み取れませんでした（%1$s）。ゲームを完全に終了して、もう一度ログインしてください。</string>
+</resources>

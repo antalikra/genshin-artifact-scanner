@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">聖遺物掃描器</string>
+    <string name="steps">1. 完全關閉原神。\n2. 點選「開始」並允許 VPN，遊戲會自動開啟。\n3. 進入遊戲世界。背包會自動讀取，無需手動開啟。</string>
+    <string name="note">VPN 僅在本機執行：遊戲流量直接傳往遊戲伺服器，不會傳送到其他任何地方。掃描期間其他 VPN 會中斷。</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="share">分享檔案</string>
+    <string name="open_optimizer">開啟 Genshin Optimizer</string>
+    <string name="status_idle">可以開始掃描</string>
+    <string name="status_waiting">等待遊戲啟動</string>
+    <string name="status_game">遊戲正在連線</string>
+    <string name="status_server">已連線到遊戲伺服器</string>
+    <string name="status_login">正在登入，等待背包資料</string>
+    <string name="status_items">聖遺物：%1$d。等待角色列表</string>
+    <string name="status_ready">完成！聖遺物：%1$d，武器：%2$d，角色：%3$d</string>
+    <string name="saved">檔案已儲存到「下載」資料夾。</string>
+    <string name="unknown_items">已略過的新物品：%1$d。需要更新本應用程式。</string>
+    <string name="error_vpn">Android 無法建立 VPN，請再試一次。</string>
+    <string name="error_no_game">此手機未安裝原神</string>
+    <string name="error_save">無法儲存檔案：%1$s</string>
+    <string name="trouble_key">遊戲更換了加密金鑰，需要更新本應用程式。</string>
+    <string name="trouble_login">無法讀取登入資料（%1$s）。請完全關閉遊戲後重新登入。</string>
+</resources>

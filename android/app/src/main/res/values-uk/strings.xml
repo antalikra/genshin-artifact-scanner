@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сканер артефактів</string>
+    <string name="steps">1. Повністю закрийте Genshin Impact.\n2. Натисніть «Почати» і дозвольте VPN. Гра відкриється сама.\n3. Увійдіть у світ. Інвентар зчитається автоматично, відкривати його не потрібно.</string>
+    <string name="note">VPN тут локальний: трафік гри йде напряму на її сервери, більше нікуди нічого не надсилається. Інший VPN на цей час вимкнеться.</string>
+    <string name="start">Почати</string>
+    <string name="stop">Зупинити</string>
+    <string name="share">Поділитися файлом</string>
+    <string name="open_optimizer">Відкрити Genshin Optimizer</string>
+    <string name="status_idle">Готовий до сканування</string>
+    <string name="status_waiting">Чекаю на запуск гри</string>
+    <string name="status_game">Гра підключається</string>
+    <string name="status_server">Є зв\'язок із сервером гри</string>
+    <string name="status_login">Виконується вхід, чекаю на інвентар</string>
+    <string name="status_items">Артефактів: %1$d. Чекаю на список персонажів</string>
+    <string name="status_ready">Готово! Артефактів: %1$d, зброї: %2$d, персонажів: %3$d</string>
+    <string name="saved">Файл збережено в «Завантаження».</string>
+    <string name="unknown_items">Пропущено нових предметів: %1$d. Потрібно оновити застосунок.</string>
+    <string name="error_vpn">Android не дав створити VPN. Спробуйте ще раз.</string>
+    <string name="error_no_game">Genshin Impact не знайдено на цьому телефоні</string>
+    <string name="error_save">Не вдалося зберегти файл: %1$s</string>
+    <string name="trouble_key">Гра змінила ключ шифрування. Потрібно оновити застосунок.</string>
+    <string name="trouble_login">Не вдалося прочитати вхід (%1$s). Повністю закрийте гру та увійдіть знову.</string>
+</resources>

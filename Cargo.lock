@@ -1519,7 +1519,7 @@ dependencies = [
 
 [[package]]
 name = "scanner-core"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "anime-game-data",
  "anyhow",

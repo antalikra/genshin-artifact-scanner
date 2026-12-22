@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pemindai Artefak</string>
+    <string name="steps">1. Tutup Genshin Impact sepenuhnya.\n2. Ketuk Mulai dan izinkan VPN. Game akan terbuka sendiri.\n3. Masuk ke dunia game. Inventaris dibaca otomatis, tidak perlu dibuka.</string>
+    <string name="note">VPN ini lokal: lalu lintas game langsung menuju servernya dan tidak ada yang dikirim ke tempat lain. VPN lain akan terputus sementara.</string>
+    <string name="start">Mulai</string>
+    <string name="stop">Hentikan</string>
+    <string name="share">Bagikan file</string>
+    <string name="open_optimizer">Buka Genshin Optimizer</string>
+    <string name="status_idle">Siap memindai</string>
+    <string name="status_waiting">Menunggu game dimulai</string>
+    <string name="status_game">Game sedang terhubung</string>
+    <string name="status_server">Terhubung ke server game</string>
+    <string name="status_login">Sedang login, menunggu inventaris</string>
+    <string name="status_items">Artefak: %1$d. Menunggu karakter</string>
+    <string name="status_ready">Selesai! Artefak: %1$d, senjata: %2$d, karakter: %3$d</string>
+    <string name="saved">File disimpan di folder Download.</string>
+    <string name="unknown_items">Item baru yang dilewati: %1$d. Aplikasi perlu diperbarui.</string>
+    <string name="error_vpn">Android gagal membuat VPN. Coba lagi.</string>
+    <string name="error_no_game">Genshin Impact tidak terpasang di ponsel ini</string>
+    <string name="error_save">Tidak dapat menyimpan file: %1$s</string>
+    <string name="trouble_key">Game mengganti kunci enkripsinya. Aplikasi perlu diperbarui.</string>
+    <string name="trouble_login">Tidak dapat membaca login (%1$s). Tutup game sepenuhnya lalu login lagi.</string>
+</resources>

@@ -10,7 +10,7 @@ Log in to the game once. The app reads artifacts, weapons, characters and materi
 
 <img src="assets/screenshot.en.png" width="300" alt="The app's main screen: a Start button and three steps">
 
-The app follows the phone's language.
+The app follows the phone's language: English, 简体中文, 繁體中文, 日本語, 한국어, Español, Português, Français, Deutsch, Bahasa Indonesia, Tiếng Việt, Русский, Українська. Found a clumsy translation? Please open an issue.
 
 ## How to use
 

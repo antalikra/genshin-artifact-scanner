@@ -1,6 +1,6 @@
 [package]
 name = "scanner-core"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 description = "Reads the Genshin inventory from login traffic and exports it as GOOD"
 

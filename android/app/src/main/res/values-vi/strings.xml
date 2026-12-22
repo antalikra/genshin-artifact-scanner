@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trình quét Thánh Di Vật</string>
+    <string name="steps">1. Đóng hoàn toàn Genshin Impact.\n2. Nhấn Bắt đầu và cho phép VPN. Trò chơi sẽ tự mở.\n3. Vào thế giới trong game. Túi đồ được đọc tự động, bạn không cần mở.</string>
+    <string name="note">VPN chỉ chạy trên máy: dữ liệu của trò chơi đi thẳng tới máy chủ của nó và không gửi đi nơi nào khác. VPN khác sẽ bị ngắt trong lúc quét.</string>
+    <string name="start">Bắt đầu</string>
+    <string name="stop">Dừng</string>
+    <string name="share">Chia sẻ tệp</string>
+    <string name="open_optimizer">Mở Genshin Optimizer</string>
+    <string name="status_idle">Sẵn sàng quét</string>
+    <string name="status_waiting">Đang chờ trò chơi khởi động</string>
+    <string name="status_game">Trò chơi đang kết nối</string>
+    <string name="status_server">Đã kết nối với máy chủ trò chơi</string>
+    <string name="status_login">Đang đăng nhập, chờ dữ liệu túi đồ</string>
+    <string name="status_items">Thánh Di Vật: %1$d. Đang chờ danh sách nhân vật</string>
+    <string name="status_ready">Xong! Thánh Di Vật: %1$d, vũ khí: %2$d, nhân vật: %3$d</string>
+    <string name="saved">Tệp đã được lưu trong mục Tải xuống.</string>
+    <string name="unknown_items">Vật phẩm mới bị bỏ qua: %1$d. Cần cập nhật ứng dụng.</string>
+    <string name="error_vpn">Android không tạo được VPN. Hãy thử lại.</string>
+    <string name="error_no_game">Điện thoại này chưa cài Genshin Impact</string>
+    <string name="error_save">Không thể lưu tệp: %1$s</string>
+    <string name="trouble_key">Trò chơi đã đổi khóa mã hóa. Cần cập nhật ứng dụng.</string>
+    <string name="trouble_login">Không đọc được dữ liệu đăng nhập (%1$s). Hãy đóng hoàn toàn trò chơi rồi đăng nhập lại.</string>
+</resources>

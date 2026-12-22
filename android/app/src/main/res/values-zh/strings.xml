@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">圣遗物扫描器</string>
+    <string name="steps">1. 完全关闭原神。\n2. 点击“开始”并允许 VPN，游戏会自动打开。\n3. 进入游戏世界。背包会自动读取，无需手动打开。</string>
+    <string name="note">VPN 仅在本机运行：游戏流量直接发往游戏服务器，不会发送到其他任何地方。扫描期间其他 VPN 会断开。</string>
+    <string name="start">开始</string>
+    <string name="stop">停止</string>
+    <string name="share">分享文件</string>
+    <string name="open_optimizer">打开 Genshin Optimizer</string>
+    <string name="status_idle">可以开始扫描</string>
+    <string name="status_waiting">等待游戏启动</string>
+    <string name="status_game">游戏正在连接</string>
+    <string name="status_server">已连接到游戏服务器</string>
+    <string name="status_login">正在登录，等待背包数据</string>
+    <string name="status_items">圣遗物：%1$d。等待角色列表</string>
+    <string name="status_ready">完成！圣遗物：%1$d，武器：%2$d，角色：%3$d</string>
+    <string name="saved">文件已保存到“下载”文件夹。</string>
+    <string name="unknown_items">已跳过的新物品：%1$d。需要更新本应用。</string>
+    <string name="error_vpn">Android 未能创建 VPN，请重试。</string>
+    <string name="error_no_game">此手机上未安装原神</string>
+    <string name="error_save">无法保存文件：%1$s</string>
+    <string name="trouble_key">游戏更换了加密密钥，需要更新本应用。</string>
+    <string name="trouble_login">无法读取登录数据（%1$s）。请完全关闭游戏后重新登录。</string>
+</resources>
