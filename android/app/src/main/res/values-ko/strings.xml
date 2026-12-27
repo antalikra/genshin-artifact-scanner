@@ -5,6 +5,7 @@
     <string name="note">VPN은 기기 안에서만 작동합니다. 게임 트래픽은 게임 서버로 바로 전달되며 다른 곳으로는 아무것도 전송되지 않습니다. 스캔 중에는 다른 VPN의 연결이 끊깁니다.</string>
     <string name="start">시작</string>
     <string name="stop">중지</string>
+    <string name="open_folder">폴더 열기</string>
     <string name="share">파일 공유</string>
     <string name="open_optimizer">Genshin Optimizer 열기</string>
     <string name="status_idle">스캔 준비 완료</string>
@@ -14,7 +15,8 @@
     <string name="status_login">로그인 중, 가방 데이터를 기다리는 중</string>
     <string name="status_items">성유물: %1$d. 캐릭터를 기다리는 중</string>
     <string name="status_ready">완료! 성유물: %1$d, 무기: %2$d, 캐릭터: %3$d</string>
-    <string name="saved">파일이 ‘다운로드’에 저장되었습니다.</string>
+    <string name="saved_title">파일이 준비되었습니다</string>
+    <string name="saved">%1$s 파일이 ‘다운로드’ 폴더에 있습니다.</string>
     <string name="unknown_items">건너뛴 새 아이템: %1$d. 앱 업데이트가 필요합니다.</string>
     <string name="error_vpn">Android가 VPN을 만들지 못했습니다. 다시 시도하세요.</string>
     <string name="error_no_game">이 휴대전화에 원신이 설치되어 있지 않습니다</string>

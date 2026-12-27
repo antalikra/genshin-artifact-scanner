@@ -40,6 +40,11 @@ class ScanService : VpnService() {
         notifications().createNotificationChannel(
             NotificationChannel(CHANNEL, getString(R.string.app_name), NotificationManager.IMPORTANCE_LOW)
         )
+        // A channel of its own: only high importance pops up over the game.
+        notifications().createNotificationChannel(
+            NotificationChannel(RESULT_CHANNEL, getString(R.string.saved_title), NotificationManager.IMPORTANCE_HIGH)
+        )
+        notifications().cancel(RESULT)
         val notification = notification(getString(R.string.status_waiting))
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
             startForeground(NOTIFICATION, notification, ServiceInfo.FOREGROUND_SERVICE_TYPE_SYSTEM_EXEMPTED)
@@ -105,7 +110,7 @@ class ScanService : VpnService() {
                 val counts = listOf(status.artifacts, status.weapons, status.characters)
                 stableTicks = if (status.ready && counts == lastCounts) stableTicks + 1 else 0
                 lastCounts = counts
-                if (stableTicks >= STABLE_TICKS && saved == null && error == null) save()
+                if (stableTicks >= STABLE_TICKS && saved == null && error == null) save(status)
                 val text = describe(this@ScanService, status)
                 if (text != notified) {
                     notified = text
@@ -116,9 +121,11 @@ class ScanService : VpnService() {
         }
     }
 
-    private fun save() {
+    private fun save(status: Status) {
         try {
-            saved = saveExport(this)
+            val export = saveExport(this)
+            saved = export
+            notifications().notify(RESULT, resultNotification(describe(this, status), export))
         } catch (e: IOException) {
             error = getString(R.string.error_save, e.message)
         }
@@ -161,11 +168,39 @@ class ScanService : VpnService() {
             .build()
     }
 
+    /** Pops up over the game and stays after the scan is stopped. */
+    private fun resultNotification(counts: String, export: Export): Notification {
+        val text = getString(R.string.saved, export.name) + "\n" + counts
+        fun activity(code: Int, action: String?) = PendingIntent.getActivity(
+            this, code,
+            // The address travels with the button: the app may be long closed when it is tapped.
+            Intent(this, MainActivity::class.java).setAction(action).setData(export.uri),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        )
+        fun button(label: Int, code: Int, action: String) =
+            Notification.Action.Builder(null, getString(label), activity(code, action)).build()
+        return Notification.Builder(this, RESULT_CHANNEL)
+            .setSmallIcon(R.drawable.ic_scan)
+            .setContentTitle(getString(R.string.saved_title))
+            .setContentText(getString(R.string.saved, export.name))
+            .setStyle(Notification.BigTextStyle().bigText(text))
+            .setContentIntent(activity(2, null))
+            .setAutoCancel(true)
+            .addAction(button(R.string.open_folder, 3, MainActivity.ACTION_OPEN_FOLDER))
+            .addAction(button(R.string.share, 4, MainActivity.ACTION_SHARE))
+            .build()
+    }
+
+    /** The file in Downloads. The system may have changed the name, so it is read back. */
+    class Export(val uri: Uri, val name: String)
+
     companion object {
         const val ACTION_START = "start"
         const val ACTION_STOP = "stop"
         private const val CHANNEL = "scan"
         private const val NOTIFICATION = 1
+        private const val RESULT_CHANNEL = "result"
+        private const val RESULT = 2
         private const val TICK_MS = 500L
         private const val STABLE_TICKS = 6
 
@@ -182,7 +217,7 @@ class ScanService : VpnService() {
             private set
         var error: String? = null
             private set
-        var saved: Uri? = null
+        var saved: Export? = null
             private set
 
         fun installedGames(context: Context) =
@@ -202,20 +237,23 @@ class ScanService : VpnService() {
         }
 
         /** Writes the export to Downloads. */
-        private fun saveExport(context: Context): Uri {
+        private fun saveExport(context: Context): Export {
             val json = Native.export() ?: throw IOException("empty export")
             val time = SimpleDateFormat("yyyy-MM-dd_HH-mm", Locale.ROOT).format(Date())
+            val wanted = "genshin_$time.json"
             val resolver = context.contentResolver
             val uri = resolver.insert(
                 MediaStore.Downloads.EXTERNAL_CONTENT_URI,
                 ContentValues().apply {
-                    put(MediaStore.Downloads.DISPLAY_NAME, "genshin_$time.json")
+                    put(MediaStore.Downloads.DISPLAY_NAME, wanted)
                     put(MediaStore.Downloads.MIME_TYPE, "application/json")
                 },
             ) ?: throw IOException("Downloads is not available")
             val out = resolver.openOutputStream(uri) ?: throw IOException("Downloads is not writable")
             out.use { it.write(json.toByteArray()) }
-            return uri
+            val name = resolver.query(uri, arrayOf(MediaStore.Downloads.DISPLAY_NAME), null, null, null)
+                ?.use { if (it.moveToFirst()) it.getString(0) else null }
+            return Export(uri, name ?: wanted)
         }
     }
 }

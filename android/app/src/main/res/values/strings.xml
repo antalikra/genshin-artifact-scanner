@@ -8,6 +8,7 @@
 
     <string name="start">Start</string>
     <string name="stop">Stop</string>
+    <string name="open_folder">Open the folder</string>
     <string name="share">Share the file</string>
     <string name="open_optimizer">Open Genshin Optimizer</string>
 
@@ -19,7 +20,8 @@
     <string name="status_items">Artifacts: %1$d. Waiting for the characters</string>
     <string name="status_ready">Done! Artifacts: %1$d, weapons: %2$d, characters: %3$d</string>
 
-    <string name="saved">The file is saved in Downloads.</string>
+    <string name="saved_title">The file is ready</string>
+    <string name="saved">The file %1$s is in the Downloads folder.</string>
     <string name="unknown_items">New items skipped: %1$d. The app needs an update.</string>
 
     <string name="error_vpn">Android refused to create the VPN. Try again.</string>

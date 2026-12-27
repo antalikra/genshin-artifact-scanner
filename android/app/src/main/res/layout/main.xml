@@ -34,6 +34,14 @@
             android:text="@string/start" />
 
         <Button
+            android:id="@+id/open_folder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:text="@string/open_folder"
+            android:visibility="gone" />
+
+        <Button
             android:id="@+id/share"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

@@ -5,6 +5,7 @@
     <string name="note">A VPN é local: o tráfego do jogo vai direto para os servidores dele e nada é enviado para outro lugar. Qualquer outra VPN é desconectada enquanto isso.</string>
     <string name="start">Iniciar</string>
     <string name="stop">Parar</string>
+    <string name="open_folder">Abrir a pasta</string>
     <string name="share">Compartilhar o arquivo</string>
     <string name="open_optimizer">Abrir o Genshin Optimizer</string>
     <string name="status_idle">Pronto para escanear</string>
@@ -14,7 +15,8 @@
     <string name="status_login">Entrando, aguardando o inventário</string>
     <string name="status_items">Artefatos: %1$d. Aguardando os personagens</string>
     <string name="status_ready">Pronto! Artefatos: %1$d, armas: %2$d, personagens: %3$d</string>
-    <string name="saved">O arquivo foi salvo em Downloads.</string>
+    <string name="saved_title">O arquivo está pronto</string>
+    <string name="saved">O arquivo %1$s está na pasta Downloads.</string>
     <string name="unknown_items">Itens novos ignorados: %1$d. O aplicativo precisa ser atualizado.</string>
     <string name="error_vpn">O Android não permitiu criar a VPN. Tente de novo.</string>
     <string name="error_no_game">O Genshin Impact não está instalado neste celular</string>

@@ -5,6 +5,7 @@
     <string name="note">VPN тут локальний: трафік гри йде напряму на її сервери, більше нікуди нічого не надсилається. Інший VPN на цей час вимкнеться.</string>
     <string name="start">Почати</string>
     <string name="stop">Зупинити</string>
+    <string name="open_folder">Відкрити папку</string>
     <string name="share">Поділитися файлом</string>
     <string name="open_optimizer">Відкрити Genshin Optimizer</string>
     <string name="status_idle">Готовий до сканування</string>
@@ -14,7 +15,8 @@
     <string name="status_login">Виконується вхід, чекаю на інвентар</string>
     <string name="status_items">Артефактів: %1$d. Чекаю на список персонажів</string>
     <string name="status_ready">Готово! Артефактів: %1$d, зброї: %2$d, персонажів: %3$d</string>
-    <string name="saved">Файл збережено в «Завантаження».</string>
+    <string name="saved_title">Файл готовий</string>
+    <string name="saved">Файл %1$s лежить у папці «Завантаження».</string>
     <string name="unknown_items">Пропущено нових предметів: %1$d. Потрібно оновити застосунок.</string>
     <string name="error_vpn">Android не дав створити VPN. Спробуйте ще раз.</string>
     <string name="error_no_game">Genshin Impact не знайдено на цьому телефоні</string>

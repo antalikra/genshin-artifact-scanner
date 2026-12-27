@@ -5,6 +5,7 @@
     <string name="note">VPN は端末内だけで動作します。ゲームの通信はゲームサーバーに直接送られ、他の場所には何も送信されません。スキャン中、他の VPN は切断されます。</string>
     <string name="start">開始</string>
     <string name="stop">停止</string>
+    <string name="open_folder">フォルダを開く</string>
     <string name="share">ファイルを共有</string>
     <string name="open_optimizer">Genshin Optimizer を開く</string>
     <string name="status_idle">スキャンできます</string>
@@ -14,7 +15,8 @@
     <string name="status_login">ログイン中です。バッグのデータを待っています</string>
     <string name="status_items">聖遺物：%1$d。キャラクターを待っています</string>
     <string name="status_ready">完了！聖遺物：%1$d、武器：%2$d、キャラクター：%3$d</string>
-    <string name="saved">ファイルを「ダウンロード」に保存しました。</string>
+    <string name="saved_title">ファイルの準備ができました</string>
+    <string name="saved">ファイル %1$s は「ダウンロード」フォルダにあります。</string>
     <string name="unknown_items">スキップした新アイテム：%1$d。アプリの更新が必要です。</string>
     <string name="error_vpn">VPN を作成できませんでした。もう一度お試しください。</string>
     <string name="error_no_game">この端末に原神がインストールされていません</string>

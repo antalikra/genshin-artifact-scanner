@@ -5,6 +5,7 @@
     <string name="note">VPN chỉ chạy trên máy: dữ liệu của trò chơi đi thẳng tới máy chủ của nó và không gửi đi nơi nào khác. VPN khác sẽ bị ngắt trong lúc quét.</string>
     <string name="start">Bắt đầu</string>
     <string name="stop">Dừng</string>
+    <string name="open_folder">Mở thư mục</string>
     <string name="share">Chia sẻ tệp</string>
     <string name="open_optimizer">Mở Genshin Optimizer</string>
     <string name="status_idle">Sẵn sàng quét</string>
@@ -14,7 +15,8 @@
     <string name="status_login">Đang đăng nhập, chờ dữ liệu túi đồ</string>
     <string name="status_items">Thánh Di Vật: %1$d. Đang chờ danh sách nhân vật</string>
     <string name="status_ready">Xong! Thánh Di Vật: %1$d, vũ khí: %2$d, nhân vật: %3$d</string>
-    <string name="saved">Tệp đã được lưu trong mục Tải xuống.</string>
+    <string name="saved_title">Tệp đã sẵn sàng</string>
+    <string name="saved">Tệp %1$s nằm trong thư mục Tải xuống.</string>
     <string name="unknown_items">Vật phẩm mới bị bỏ qua: %1$d. Cần cập nhật ứng dụng.</string>
     <string name="error_vpn">Android không tạo được VPN. Hãy thử lại.</string>
     <string name="error_no_game">Điện thoại này chưa cài Genshin Impact</string>

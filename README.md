@@ -17,8 +17,8 @@ The app follows the phone's language: English, 简体中文, 繁體中文, 日�
 1. Install the APK. Android warns about an unknown source because the app is not from a store.
 2. Close Genshin Impact completely.
 3. Tap **Start** and allow the VPN. The game opens by itself.
-4. Enter the world and wait for the "Done!" notification.
-5. The file `genshin_<date>.json` is now in **Downloads**. Tap **Stop**.
+4. Enter the world and wait. When everything is read, a notification says "The file is ready".
+5. The file `genshin_<date>.json` is now in **Downloads**. **Open the folder** in the notification or in the app takes you there. Tap **Stop**.
 6. In Genshin Optimizer open Settings → Upload and choose the file.
 
 By default Genshin Optimizer deletes weapons and artifacts that are not in the imported file. Untick "Delete weapons/artifacts not in import" if you don't want that.
@@ -64,7 +64,7 @@ The app is a small Kotlin shell around a Rust core:
 
 ## Building
 
-You need Windows with PowerShell 7, JDK 17, Android SDK 35 with an NDK, Gradle 8.9 and stable Rust. Set `JAVA_HOME` and `ANDROID_HOME`, then:
+You need Windows with PowerShell 7, JDK 17, Android SDK 36 with an NDK, Gradle 8.9 and stable Rust. Set `JAVA_HOME` and `ANDROID_HOME`, then:
 
 ```powershell
 ./build.ps1
